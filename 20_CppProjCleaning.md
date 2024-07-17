@@ -29,7 +29,7 @@
   <PropertyGroup Label="UserMacros" />
   ...
 ```
-- A la fin du fichier, dans le groupe `ExtensionTargets`, insérer les cibles C++ de `zou`
+- A la fin du fichier, dans le groupe `ExtensionTargets`, insérer les cibles C++ de *zou*
 ```
   ...
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
