@@ -1,5 +1,3 @@
-# zou-build
-
 Un sous-module de *build* conçu pour normaliser et faire évoluer des projets écrits dans différents languages.
   
 Chez Epsitec, nos projets de base (**comptabilité**, **facturation** et **salaires**) partagent certaines fonctionnalités à l'aide de sous-modules *git*. Un tel partage de code fournit pas mal d'avantages mais aussi quelques inconvénients. En effet, le paramétrage d'un projet de sous-module peut se répercuter sur tous les projets qui en dépendent.
