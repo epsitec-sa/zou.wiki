@@ -1,5 +1,3 @@
-## [Introduction](zou-build)
-
 ## [Le modèle logique ou la trinité *zou*](Le-modèle-logique-ou-la-trinité-zou)
 
 ## [Feuilles de propriétés](Feuilles-de-propriétés)
