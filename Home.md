@@ -14,17 +14,17 @@ Une solution serait de créer plusieurs branches *git* dans chaque sous-module, 
 - il permet d'unifier, de normaliser et surtout de virtualiser le paramétrage des projets partagés.
 - il suggère une certaine organisation des différents composants.
 
-## [[Le modèle logique ou la trinité *zou*|1_LogicalModel.md]]
+## [Le modèle logique ou la trinité *zou*](1_LogicalModel.md)
 
-## [[Feuilles de propriétés|2_PropertySheet.md]]
+## [Feuilles de propriétés](2_PropertySheet.md)
 
-## [[Feuilles de propriétés virtuelles|3_VirtualPropertySheet.md]]
+## [Feuilles de propriétés virtuelles](3_VirtualPropertySheet.md)
 
-## [[Surcharge d'une feuille de propriétés|4_PropertySheetOverride.md]]
+## [Surcharge d'une feuille de propriétés](4_PropertySheetOverride.md)
 
-## [[Surcharge *partagée* d'une feuille de propriétés|5_PropertySheetSharedOverride.md]]
+## [Surcharge *partagée* d'une feuille de propriétés](5_PropertySheetSharedOverride.md)
 
-## [[Surcharge *partielle* d'une feuille de propriétés|6_PropertySheetPartialOverride.md]]
+## [Surcharge *partielle* d'une feuille de propriétés](6_PropertySheetPartialOverride.md)
 
-## [[Zouification d'un projet C++|20_CppProjCleaning.md]]
+## [Zouification d'un projet C++](20_CppProjCleaning.md)
 
