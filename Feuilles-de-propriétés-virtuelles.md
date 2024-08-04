@@ -11,7 +11,7 @@ dossier  auquel tous les projets ont accès. Ce dossier, c'est *zou*, en tant qu
 sous-module git du *bundle* auquel il est attaché.
 
 Voici le code de la feuille de propriétés virtuelle
-[zou/Cpp.NTVersion.props](Cpp.NTVersion.props) dans laquelle on a omis quelques
+[zou/Cpp.NTVersion.props](https://github.com/epsitec-sa/zou/blob/master/Cpp.NTVersion.props) dans laquelle on a omis quelques
 sections pour faire ressortir les similitudes avec le fichier
 `NTVersion.XP.props` généré dans [l'exemple précédent](2_PropertySheet.md).
 
@@ -55,7 +55,7 @@ Les dossiers qui se se chevauchent ne sont pas revisités. Voici le code qui gè
 	(4)	    <PreprocessorDefinitions>_WIN32_WINNT=$(NTVersion);%(PreprocessorDefinitions)</PreprocessorDefinitions>
 		...
 
-1. Le script [zou.props](zou.props) `(1)` définit, entre autres, les variables
+1. Le script [zou.props](https://github.com/epsitec-sa/zou/blob/master/zou.props) `(1)` définit, entre autres, les variables
 globales suivantes:
 
 		$(BundleDir)                               : dossier racine du bundle.
@@ -71,7 +71,7 @@ est **surchargée**.
 3. Si après l'étape précédente, la variable `NTVersion` n'est toujours pas
 initialisée `(3)`, on importe la **feuille de propriétés par défaut**
 `$(ZouPrivateDir)$(MSBuildThisFileName).Default$(MSBuildThisFileExtension)` - dans notre exemple il s'agit du script
-[zou/private/Cpp.NTVersion.**Default**.props](private/Cpp.NTVersion.Default.props) dont le code
+[zou/private/Cpp.NTVersion.**Default**.props](https://github.com/epsitec-sa/zou/blob/master/private/Cpp.NTVersion.Default.props) dont le code
 est le suivant:
 
 		<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
