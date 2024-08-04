@@ -49,11 +49,11 @@ Dans l'exemple ci-dessous, les projets `S1` et `S2` sont **partagés**. Les autr
 Comme on peut le voir dans le schéma logique précédent, un projet peut être partagé par plusieurs solutions et par plusieurs *bundles*. Le **contexte d'exécution** ***zou*** est défini par les propriétés `ZouDir`, `BundleDir`, `SolutionDir` et `ProjectDir` qui permettent de paramétrer et de relativiser l'exécution de chaque projet.
 
 > - la variable `ZouDir` pointe sur le dossier du sous-module *zou* et vaut `$(BundleDir)zou\`.
-> - la variable `BundleDir` est définie dans [zou.props](zou.props).
+> - la variable `BundleDir` est définie dans [zou.props](https://github.com/epsitec-sa/zou/blob/master/zou.props).
 > - la propriété `SolutionDir` n'est pas définie lorsque l'on exécute un projet. Dans ce cas sa valeur est fixée par *MSBuild* et vaut `'*Undefined*'`.
 
 # Contexte de configuration
 Similairement au *contexte d'exécution*, le **contexte de configuration** ***zou*** définit les propriétés `ZouBundleDir`, `ZouSolutionDir` et `ZouProjectDir` qui pointent sur des sous-dossiers de configuration nommés `zou.cfg` et situés respectivement dans les dossiers `BundleDir`, `SolutionDir` et `ProjectDir`. Ces dossiers de configuration vont nous permettre de stocker des informations relatives au projet, à la solution ou au *bundle*.
 
-> - les variables `ZouBundleDir`, `ZouSolutionDir` et `ZouProjectDir` sont définies dans [zou.props](zou.props).
+> - les variables `ZouBundleDir`, `ZouSolutionDir` et `ZouProjectDir` sont définies dans [zou.props](https://github.com/epsitec-sa/zou/blob/master/zou.props).
 > - la propriété `ZouSolutionDir` n'est pas initialisée lorsque l'on exécute un projet. Dans ce cas sa valeur est vide.
